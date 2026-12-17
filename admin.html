@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Dream8 MultiMedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">Dream8 MultiMedia</a>
+
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+        <nav id="navigation">
+            <a href="index.html">Home</a>
+            <a href="contact.html">Enquiry</a>
+            <a href="admin.html" class="active">Admin</a>
+        </nav>
+    </header>
+
+    <main class="admin-page">
+        <section id="loginSection" class="admin-login-box">
+            <div class="section-title">
+                <h2>Admin Login</h2>
+                <p>Enter your username and password to view database enquiries.</p>
+            </div>
+
+            <form class="contact-form" id="adminLoginForm">
+                <input type="text" name="username" placeholder="Admin Username" autocomplete="username" required>
+                <input type="password" name="password" placeholder="Admin Password" autocomplete="current-password" required>
+                <button type="submit" class="submit-btn">Sign In</button>
+                <p id="loginMessage" class="status-message"></p>
+            </form>
+        </section>
+
+        <section id="dashboardSection" class="admin-dashboard hidden">
+            <div class="admin-toolbar">
+                <div>
+                    <h2>Saved Enquiries</h2>
+                    <p id="adminSubtitle">Viewing records from MySQL</p>
+                </div>
+                <div class="admin-actions">
+                    <input type="search" id="searchInput" class="admin-search" placeholder="Search name, email, subject...">
+                    <button type="button" id="refreshBtn" class="admin-btn">Refresh</button>
+                    <button type="button" id="logoutBtn" class="admin-btn secondary">Logout</button>
+                </div>
+            </div>
+
+            <p id="dashboardMessage" class="status-message"></p>
+
+            <div class="table-wrapper">
+                <table class="enquiries-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Date</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Subject</th>
+                            <th>Message</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="enquiriesBody"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h3>Dream8 Multimedia</h3>
+        <p>Quality | Trust | Reliability</p>
+        <p>© 2026 DREAM8 MULTIMEDIA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="admin.js"></script>
+</body>
+
+</html>

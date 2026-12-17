@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Dream8 MultiMedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">Dream8 MultiMedia</a>
+
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+        <nav id="navigation">
+            <a href="index.html#about">About Us</a>
+            <a href="index.html#team">Our Team</a>
+            <a href="index.html#testimonials">Testimonials</a>
+            <a href="contact.html" class="active">Enquiry</a>
+            <a href="admin.html"class="active">Admin Login</a>
+        </nav>
+    </header>
+
+    <section class="contact contact-page" id="contact">
+
+        <div class="section-title">
+            <h2>Contact Us</h2>
+            <p>Have a question? Send us an enquiry.</p>
+        </div>
+
+        <form class="contact-form" id="enquiryForm">
+
+            <input type="text" name="name"
+                placeholder="Your Full Name" required>
+
+            <input type="email" name="email"
+                placeholder="Your Email Address" required>
+
+            <input type="tel" name="phone"
+                placeholder="Your Mobile Number" required>
+
+            <input type="text" name="subject"
+                placeholder="Subject" required>
+
+            <textarea name="message"
+                placeholder="Write Your Message Here..."
+                required></textarea>
+
+            <button type="submit" class="submit-btn">
+                Submit Enquiry
+            </button>
+            <p id="formMessage"></p>
+
+        </form>
+
+    </section>
+
+    <footer>
+
+        <h3>Dream8 Multimedia</h3>
+        <p>Quality | Trust | Reliability</p>
+        <p>© 2026 DREAM8 MULTIMEDIA. All Rights Reserved.</p>
+       
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

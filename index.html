@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dream8 MultiMedia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+     <a href="index.html" class="logo">Dream8 MultiMedia</a>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <nav id="navigation">
+    <a href="#about">About Us</a>
+    <a href="#team">Our Team</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="contact.html">Enquiry</a>
+    <a href="admin.html">Admin Login</a>
+    </nav>
+    </header>
+
+<section class="hero-slider">
+
+    <div class="slides">
+
+        <div class="slide active">
+            <img src="download.jpg.jpeg" alt="Dream8 Multimedia">
+            <div class="slide-content">
+                <h1>Ideas That Inspire</h1>
+                <p>Creative Solutions. Powerful Experiences.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="download (1).jpg.jpeg" alt="Creative Solutions">
+            <div class="slide-content">
+                <h1>Think Beyond Limits</h1>
+                <p>Transforming Ideas Into Reality.</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="download (2).jpg.jpeg" alt="Digital Innovation">
+            <div class="slide-content">
+                <h1>Creating Digital Excellence</h1>
+                <p>Innovation That Moves Your Business Forward.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="slider-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+    <button class="slider-btn next" onclick="changeSlide(1)">&#10095;</button>
+
+    <div class="slider-dots">
+        <span onclick="currentSlide(0)" class="dot active"></span>
+        <span onclick="currentSlide(1)" class="dot"></span>
+        <span onclick="currentSlide(2)" class="dot"></span>
+    </div>
+
+</section>
+
+    <section class="about" id="about">
+
+     <div class="section-title">
+     <h2>About Us</h2>
+     <p>Know more about our company</p>
+     </div>
+
+    <div class="about-content">
+     <p>
+     At Dream8 We don't just build; we craft entire ecosystems.
+     From the first spark of an idea to final execution,
+     we empower businesses to blast off without limits.
+    </p>
+    <br>
+    <p>
+     Our goal is To bridge the gap between human creativity
+     and machine intelligence, becoming the silent architects
+     of a smarter, more beautiful digital world.
+    </p>
+    </div>
+    </section>
+
+    <section class="team" id="team">
+
+    <div class="section-title">
+     <h2>Our Team</h2>
+     <p> Meet the people behind our success </p>
+     </div>
+
+    <div class="team-grid">
+
+    <div class="team-card">
+    <img src="cropped_circle_image.png"alt="Profile Photo">
+    <h3>Swapnil Vira </h3>
+    <p>Founder / Director</p>
+    <p>Leading the company with vision and dedication.</p>
+    </div>
+
+    <div class="team-card">
+   <img src="cropped_circle_image.png "alt="Profile photo">
+    <h3>Yash Khandelwal</h3>
+    <p>Manager</p>
+    <p>Managing business operations and coordination.</p>
+    </div>
+
+    <div class="team-card">
+   <img src="cropped_circle_image.png "alt="Profile Photo">
+    <h3>Varun Jain</h3>
+    <p>Executive</p>
+    <p>Supporting customers and business development.</p>
+    </div>
+    </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+
+    <div class="section-title">
+    <h2>Testimonials</h2>
+    <p>What people say about us</p>
+    </div>
+
+<div class="testimonial-card">
+
+    <p>
+     "We appreciate the company's commitment to
+      quality and customer service. Their team is
+      professional and helpful."
+     </p>
+
+    <h3>Karan Jain</h3>
+    <span>Customer</span>
+
+    </div>
+    </section> 
+
+    <footer>
+
+        <h3>Dream8 Multimedia</h3>
+        <p>Quality | Trust | Reliability</p>
+        <p>© 2026 DREAM8 MULTIMEDIA. All Rights Reserved.</p>
+        
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
